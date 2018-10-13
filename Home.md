@@ -12,10 +12,10 @@ Don't hesit to watch the project and Star it if you like it! 👍
 	- [X] List file(s)
 - [X] Windows
 	- [X] Compress
-	- [ ] Extract All
+	- [X] Extract All
 	- [ ] Extract specific file
 	- [X] List file(s)
-- [ ] Darwin ( Mac OS )
-	- [ ] Compress
-	- [ ] Extract
-	- [ ] List file(s)
+- [?] Darwin ( Mac OS )
+	- [?] Compress
+	- [?] Extract
+	- [?] List file(s)
